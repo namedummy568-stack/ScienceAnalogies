@@ -1,6 +1,6 @@
 # Photosynthesis: A Plant's Kitchen
 
-Imagine a plant is like a tiny chef in its own kitchen!
+Imagine a plant is like a tiny chef in its own kitchen! It uses sunlight, water, and air to make its own food.
 
 **Ingredients:**
 *   **Sunlight:** This is like the oven that gives energy to cook.
